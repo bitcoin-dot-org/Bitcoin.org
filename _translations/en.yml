@@ -606,8 +606,10 @@ en:
     pagedesc: "Places to buy bitcoin in exchange for other currencies."
     exchange: "Bitcoin Exchanges"
   site-blog:
+    metadescription: "Browse the Bitcoin.org blog archive for project announcements, contributor updates, Bitcoin Core news, and articles published from 2015 to 2019."
     loadmore-posts: "Load more posts"
   alerts:
+    metadescription: "Review archived Bitcoin.org network alerts and security notices, including their dates, historical context, and related updates."
     loadmore-alerts: "Load more alerts"
   events:
     title: "Conferences and Events - Bitcoin"
@@ -1274,10 +1276,6 @@ en:
     taxtxt: "Bitcoin is not an official currency. That said, most jurisdictions still require you to pay income, sales, payroll, and capital gains taxes on anything that has value, including bitcoins. It is your responsibility to ensure that you adhere to <a href=\"https://en.wikipedia.org/wiki/Legality_of_bitcoin_by_country\">tax and other legal or regulatory mandates</a> issued by your government and/or local municipalities."
   full-node:
     metadescription: "Learn how to run a Bitcoin full node, including hardware, storage and bandwidth requirements, Bitcoin Core setup, pruning, networking, and security."
-  alerts:
-    metadescription: "Review archived Bitcoin.org network alerts and security notices, including their dates, historical context, and related updates."
-  site-blog:
-    metadescription: "Browse the Bitcoin.org blog archive for project announcements, contributor updates, Bitcoin Core news, and articles published from 2015 to 2019."
   version-history:
     metadescription: "Browse Bitcoin Core version history and release notes, including publication dates, upgrade information, bug fixes, and security updates."
   bitcoin-core-overview:
