@@ -6,6 +6,9 @@ added to the `_posts` directory with the naming convention:
 two-digit numbers).  The YAML front matter should be similar to this:
 
     ---
+    # This file is licensed under the MIT License (MIT) available on
+    # https://opensource.org/licenses/MIT.
+
     type: posts
     layout: post
     lang: en
