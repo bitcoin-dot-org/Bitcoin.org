@@ -1041,20 +1041,19 @@ subsections for details.
 
 ### Testing Connections
 
-The BitNodes project provides an online tool to let you test whether
-your node accepts inbound connections. Before using BitNodes, you must first
-ensure that your node is fully synced with the blockchain. Once you've done so,
-start Bitcoin Core (either the GUI or the daemon), wait 10 minutes, and then
-[visit the Bitnodes page](https://bitnodes.io/#join-the-network). The tool
-will attempt to guess your IP address---if the address is wrong (or
-blank), you will need to enter your address manually.
+Crawly provides a free online tool to test whether your node accepts
+inbound connections. Before using it, you must first ensure that your node
+is fully synced with the blockchain. Once you've done so, start Bitcoin Core
+(either the GUI or the daemon), wait 10 minutes, and then [visit the Crawly
+check page](https://crawly.watch/check). Enter your node's public IP address
+(or its .onion address) and port, usually 8333.
 
-![Bitnodes Tool](/img/full-node/en-bitnodes-tool.png?{{site.time | date: '%s'}})
+![Crawly check tool](/img/full-node/en-crawly-check.png?{{site.time | date: '%s'}})
 
-After you press Check Node, the tool will inform you whether your port
-is open (green box) or not open (red box). If you get the green box, you
-don't need to do anything---you accept inbound connections.  If you get
-the red box, please read the [enabling
+After you press Check, Crawly will try to connect to your node the same way
+any other Bitcoin node would and tell you whether it accepted the
+connection. If it did, you don't need to do anything---you accept inbound
+connections. If it did not, please read the [enabling
 connections](#enabling-connections) subsection.
 
 
