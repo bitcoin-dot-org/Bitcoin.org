@@ -150,26 +150,21 @@ Then to enable some plugins or languages, you can add them back in.
 For example:
 
     ## Slower (but still pretty fast) build and test
-    ENABLED_PLUGINS="autocrossref" ENABLED_LANGS="en fr" make -i valid
+    ENABLED_PLUGINS="releases" ENABLED_LANGS="en fr" make -i valid
 
 Plugins include:
 
 | Plugin       | Seconds | Remote APIs    | Used For
 |--------------|---------|----------------|------------------------
 | alerts       | 5       | --             | Network alert pages
-| autocrossref | 90      | --             | Developer documentation
 | bips         | 40      | GitHub.com     | Bitcoin Improvement Proposals
 | contributors | 5       | GitHub.com     | Contributor listings
-| glossary     | 30      | --             | Developer glossary
 | redirects    | 20      | --             | Redirects from old URLs
 | releases     | 10      | --             | Bitcoin Core release notes; Download page
 | sitemap      | 10      | --             | /sitemap.xml
 
-Notes: some plugins interact with each other or with translations; for example
-running
-'autocrossref' and 'glossary' takes longer than running each other
-separately. Also, plugins that use remote APIs may take a long time to
-run if the API site is running slow.
+Note: plugins that use remote APIs may take a long time to run if the API
+site is running slow.
 
 For a list of languages, look in the `_translations` directory.
 

@@ -25,8 +25,8 @@ requesting to be added.
 
 For sections with country subdivision, adding a new country requires placing
 the country's flag SVG at `/img/flags/XX.svg` (where `XX` is the ISO 3166-1
-alpha-2 code) and referencing it from the country block. Use an existing
-country block as a guide.
+alpha-2 code), along with a PNG version of the same name, and referencing the
+SVG from the country block. Use an existing country block as a guide.
 
 ### Build Checks
 
